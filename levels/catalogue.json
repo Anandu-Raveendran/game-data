@@ -1,0 +1,12 @@
+{
+ "missions": [
+  {
+   "id": "bonus01",
+   "name": "Operation Loose Thread",
+   "about": "A small one: a cook, a camp and a sandstorm",
+   "size": 176161,
+   "sha256": "cee0b9d94f8332f807b89c169710b683f90c1dcd27f1e7c9cb909bfa3bfe727b",
+   "format": 1
+  }
+ ]
+}
